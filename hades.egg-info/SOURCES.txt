@@ -1,0 +1,14 @@
+LICENSE
+README.md
+setup.py
+hades/__init__.py
+hades/gen.py
+hades/misc.py
+hades/mmd.py
+hades/mmd_data.json
+hades/mmd_data_big.json
+hades.egg-info/PKG-INFO
+hades.egg-info/SOURCES.txt
+hades.egg-info/dependency_links.txt
+hades.egg-info/requires.txt
+hades.egg-info/top_level.txt
